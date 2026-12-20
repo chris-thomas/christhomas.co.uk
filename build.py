@@ -303,6 +303,16 @@ def build_homepage(posts):
             ),
             P(
                 "I'm a UK-based AI and software engineer interested in how modern models actually work under the hood, from diffusion loss functions and model architectures to edge computer vision, neuro-symbolic reasoning, and assistive robotics. I write regularly about my experiments, read papers closely, and build practical systems.",
+                cls="hero-lead hero-lead-tight prose-width",
+            ),
+            P(
+                "My article on ",
+                A(
+                    "Convolutional Neural Networks",
+                    href="/blog/2019/05/27/an-introduction-to-convolutional-neural-networks/",
+                    cls="inline-link",
+                ),
+                " has been used as required reading in a course at UNSW Sydney and cited in a lecture at CNRS (France's national public research organisation), a 2023 NIE Singapore paper and a Louisiana State University master's thesis.",
                 cls="hero-lead prose-width",
             ),
             Div(

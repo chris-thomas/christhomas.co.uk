@@ -153,6 +153,10 @@ a {
   margin-bottom: 1.5rem;
 }
 
+.hero-lead-tight {
+  margin-bottom: 1rem;
+}
+
 .hero-links {
   display: flex;
   flex-wrap: wrap;
